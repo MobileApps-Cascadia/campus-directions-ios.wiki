@@ -18,4 +18,4 @@
 * [Screen Flow]()
 * [Sequence Diagram]()
 ### User Testing
-* [Figma UI Test](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=22%3A1&scaling=scale-down)
+* [Figma UI Test](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=2%3A9&scaling=scale-down)

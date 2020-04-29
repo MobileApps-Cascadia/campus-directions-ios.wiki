@@ -1,5 +1,3 @@
-# Use Cases
-
 ## Use Case #1
 **Precondition**: Database contains destination, location paired information.  
 **Description**: A splash screen shows for a moment, then the destination screen. A building is chosen from the drop down menu, then the text entry line is touched which brings up a soft keyboard. A room number is entered and the search button is pressed, hiding the keyboard. The QR scanning screen pops up. A QR code is read through the camera which pulls location information into the app. A screen pops up with a simple direction pulled from the apps database (resulting from the specific location and destination combination). App is terminated.   

@@ -1,4 +1,4 @@
-**QRCode**  
+<h3> QRCode  Example</h3>
 <pre><code>
 {
   id: “QR011”,
@@ -8,7 +8,7 @@
 }
 </code></pre>
 
-**Building**  
+<h3> Building  Example</h3>
 <pre><code>
 {
   id: “LB2”,
@@ -26,7 +26,7 @@
             name: “Study Room 120”,
             lat: 122.56,
             lng: 44.13
-          },
+          }
   ]
 }
 </code></pre>

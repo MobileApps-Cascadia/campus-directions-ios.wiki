@@ -1,7 +1,7 @@
 ## Backend
 **AWS DynamoDB** 
    
-**AWS Serverless Framework**: NodeJS, AWS Lambda, and AWS API Gateway.    
+**AWS Serverless Framework**: AWS Lambda, and AWS API Gateway.    
 
 **MapBox GL**: MapBox Directions API  
 
@@ -13,4 +13,4 @@
 
 
 ## Languages
-**React.js
+**React.js**

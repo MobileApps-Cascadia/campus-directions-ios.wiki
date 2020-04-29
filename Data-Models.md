@@ -1,10 +1,10 @@
-Table Name: **QR_CODES**
-Model: **QRCode**
-**Parameter**	**Data Type**	**Constraints/Notes**
-id (PrimaryKey)	String	        Required. Reference to location of QR sign on campus.
-name (SortKey)	String	        Name of location.
-lat	        Float	        Latitude measured in degrees. Latitude of QR sign.
-lng	        Float	        Longitude measured in degrees. Longitude of QR sign.
+Table Name: **QR_CODES**  
+Model: **QRCode**  
+**Parameter**	**Data Type**	**Constraints/Notes**   
+id (PrimaryKey)	String	        Required. Reference to location of QR sign on campus.  
+name (SortKey)	String	        Name of location.  
+lat	        Float	        Latitude measured in degrees. Latitude of QR sign.  
+lng	        Float	        Longitude measured in degrees. Longitude of QR sign.  
 
 Table Name: **BUILDINGS**
 Model: **Building**

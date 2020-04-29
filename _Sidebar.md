@@ -1,4 +1,6 @@
 ![CampusDirections App logo]()
-### CampusDirections
+### Campus Directions
 
-***Overview
+***
+### Overview
+*[Home](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)

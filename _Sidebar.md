@@ -9,6 +9,7 @@
 * [UI Design](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
 ### API Design
+* [Method Definitions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
 * [Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)

@@ -1,5 +1,5 @@
 ![Campus Directions Logo](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/serverless-framework/assets/campus-directions-logo.png)
-# [Campus Directions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)
+[**Campus Directions**](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)
 ***
 ### App Design
 * [Target Audiences](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Target-Audience)

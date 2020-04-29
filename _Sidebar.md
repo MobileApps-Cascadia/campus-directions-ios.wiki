@@ -1,7 +1,6 @@
 ![Campus Directions Logo](https://slack-files.com/T011P1QHWG5-F01332S47J5-bd9d5e152d)
-### Campus Directions
+### [Campus Directions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)
 ***
-### [Home](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)
 ### App Design
 * [Target Audiences](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Target-Audience)
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)

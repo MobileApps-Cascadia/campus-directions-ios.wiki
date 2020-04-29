@@ -1,2 +1,7 @@
-## Technology Stack
-The technology stack utilized for this app will be React Native, for the frontend User Interface (UI) and Amazon Web Services (AWS) for the backend. The API and Database will be hosted on the cloud using AWS; API Gateway, Lambda Functions, S3 and DynamoDB. Another third-party library used will be, MapBox, which provides a Directions API and Map SDK, for retrieving step-by-step directions.  
+## Backend
+* AWS DynamoDB.  
+* AWS Serverless Framework - AWS Lambda and AWS API Gateway.  
+* MapBox - MapBox Directions API. 
+## Frontend
+* React Native - An open-source mobile application framework created by Facebook. It is used to develop applications for Android, iOS, Web and UWP by enabling developers to use React along with native platform capabilities.   
+* React Native MapBox - An unofficial React Native library for building maps with the Mapbox Maps SDK for iOS and Mapbox Maps SDK for Android.  

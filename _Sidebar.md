@@ -12,7 +12,7 @@
 * [Data Model Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
 ### API Design
 * [Framework](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Framework)
-* [Method Definitions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
+* [API Functions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
 ### Diagrams
 * [Screen Flow]()
 * [Sequence Diagram]()

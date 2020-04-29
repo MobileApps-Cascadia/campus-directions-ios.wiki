@@ -1,11 +1,15 @@
 ## About Campus Directions
-Campus Directions is a mobile app that is designed to help users navigate a university/college campus by using a QR scanner, backend database support and other features of a mobile device. Initially designed for mobile use, the app is a project for Cascadia College. The user shall be able to request directions to specific building based on the their location.  
+Campus Directions is a mobile app that is designed to help users navigate a college campus, by utilizing QR markers that provide users with step-by-step direction to campus buildings.  
   
-When a user needs directions to a building on campus, they shall select a pre-defined destination (campus building) and then scan a nearby QR code which defines the users location. Given these two coordinates, Campus Directions shall display a set of walking steps and a map for the user. 
+When a user needs directions to a building on campus, they shall select a pre-defined destination (campus building). Given these two coordinates, Campus Directions shall display a set of walking steps and a map for the user. 
 
 ## Target Audience
-**New Students**: Any student who is new to Cascadia Community College.  
-**Visitors**: Any person that has come to Cascadia Community college to visit a student, teacher, advisor, attend a meeting, graduation, etc.  
-**Guest Speakers**: Any person that has come to Cascadia Community college to be a guest speaker.  
-**Lost students**: Any current or future student who is lost and needs directions.  
-**Teachers**: Any teacher who is giving class at Cascadia Community College and needs directions.  
+**New Students**: Any student who is new to the campus.  
+
+**Visitors**: Any person that has come to the college to visit a student, teacher, advisor, attend a meeting, graduation, etc.  
+
+**Guest Speakers**: Any person that has come to the college to be a guest speaker.  
+
+**Current Students**: Any current or future student who is lost and needs directions.
+  
+**Employees**: Any college employee who needs directions to a building on campus.  

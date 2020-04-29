@@ -1,0 +1,2 @@
+## Technology Stack
+The technology stack utilized for this app will be React Native, for the frontend User Interface (UI) and Amazon Web Services (AWS) for the backend. The API and Database will be hosted on the cloud using AWS; API Gateway, Lambda Functions, S3 and DynamoDB. Another third-party library used will be, MapBox, which provides a Directions API and Map SDK, for retrieving step-by-step directions.  

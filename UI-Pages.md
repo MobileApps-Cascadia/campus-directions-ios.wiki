@@ -1,1 +1,2 @@
-[View on Figma](https://www.figma.com/file/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=0%3A1)
+**Splash Screen**   
+![Splash Screen](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/serverless-framework/assets/splash.png)

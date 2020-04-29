@@ -9,7 +9,7 @@
 |   lng| Float  |  Longitude measured in degrees. Longitude of QR sign. |
 
 #
-|Table Name: Buildings |   |   |
+|Table Name: BUILDINGS |   |   |
 |---|---|---|
 |**Data Model**: ***Building***|  | |
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |

@@ -1,4 +1,4 @@
-![CampusDirections App logo](https://campus-directions.slack.com/files/U0128FKM7PA/F01332S47J5/campus-directions-logo.png)
+![CampusDirections App logo](https://slack-files.com/T011P1QHWG5-F01332S47J5-bd9d5e152d)
 ### Campus Directions
 
 ***

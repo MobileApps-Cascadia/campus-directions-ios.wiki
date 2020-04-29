@@ -9,8 +9,8 @@
 * [UI Design](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 ### Data Design
 * [Database]()
-* [Data Models]()
-* [Data Model Examples]()
+* [Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)
+* [Data Model Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
 ### Diagrams
 * [Screen Flow]()
 * [Sequence Diagram]()

@@ -12,8 +12,8 @@
 |---|---|---|
 |**Data Model**: | ***Building*** | |
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
-|  id (PrimaryKey)|   String|  Required. Building Code (eg: LB2) |
-|   name (SortKey)| String  |  Required. Building name (eg: Library 2) |
+|  id (PrimaryKey)|   String|  Required. Building Code|
+|   name (SortKey)| String  |  Required. Building name |
 |   lat| Float  |  Latitude measured in degrees. |
 |   lng| Float  |  Longitude measured in degrees. |
 |   rooms| Array  |  List of _**Room**_ objects. |

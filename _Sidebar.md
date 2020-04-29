@@ -2,11 +2,12 @@
 ### Campus Directions
 
 ***
-### Overview
+### App Design
 * [Home](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Home)
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)
 * [UI Design](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
+### API Design
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
 * [Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)

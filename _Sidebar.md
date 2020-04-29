@@ -8,12 +8,12 @@
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)
 * [UI Design](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
-### API Design
-* [Method Definitions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
 * [Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)
 * [Data Model Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
+### API Design
+* [Method Definitions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
 ### Diagrams
 * [Screen Flow]()
 * [Sequence Diagram]()

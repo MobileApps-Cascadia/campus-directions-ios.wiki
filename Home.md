@@ -1,7 +1,7 @@
 # Welcome to the Campus Directions Wiki Page
 
 ## Description
-Campus Directions is a mobile app that is designed to help users navigate a university/college campus, by using a QR scanner, backend database support and other features of the mobile device. Initially designed for mobile use, the app is a project for Cascadia College. The user will be able to request directions to specific building based on the their location.  
+Campus Directions is a mobile app that is designed to help users navigate a university/college campus by using a QR scanner, backend database support and other features of a mobile device. Initially designed for mobile use, the app is a project for Cascadia College. The user will be able to request directions to specific building based on the their location.  
   
 When a user needs directions to a building on campus, they shall select a pre-defined destination (campus building) and then scan a nearby QR code which defines the users location. Given these two coordinates, Campus Directions shall display a set of walking steps and a map for the user. 
 

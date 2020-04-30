@@ -1,8 +1,6 @@
-<p><strong><a href="https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki">CAMPUS</strong></p>
+<p><strong><a href="https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki">Campus Directions</strong></p>
 
 ![Campus Directions Logo](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/serverless-framework/assets/campus-directions-logo.png)
-<p><strong><a href="https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki">DIRECTIONS</strong></p>
-</a>
 
 ***
 ### App Design

@@ -15,6 +15,5 @@
 * [API Functions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Methods)
 ### Diagrams
 * [Screen Flow](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Screen-Flow)
-* [Sequence Diagram]()
 ### User Testing
 * [Figma UI Test](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=2%3A9&scaling=scale-down)

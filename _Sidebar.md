@@ -1,7 +1,5 @@
-<p><strong><a href="https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki">Campus Directions</strong></p>
-
 ![Campus Directions Logo](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/serverless-boilerplate/assets/campus-directions-logo.png)
-
+# Campus Directions
 ***
 ### App Design
 * [Target Audiences](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Target-Audience)
@@ -10,7 +8,7 @@
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
-* [Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)
+* [Data Tables and Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)
 * [Data Model Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
 ### API Design
 * [Framework](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Framework)

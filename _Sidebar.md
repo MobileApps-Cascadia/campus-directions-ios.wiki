@@ -16,4 +16,4 @@
 ### Diagrams
 * [Screen Flow](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Screen-Flow)
 ### User Testing
-* [Figma UI Test](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=2%3A9&scaling=scale-down)
+* [Interactive Figma UI](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=2%3A9&scaling=scale-down)

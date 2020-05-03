@@ -24,5 +24,4 @@
 |---|---|---|
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
 |  roomId |   String|  Required. AKA Room number. |
-|   lat| Float  |  Latitude measured in degrees. |
-|   lng| Float  |  Longitude measured in degrees. |
+|   floorNumber| Integer  |   |

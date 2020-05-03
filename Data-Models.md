@@ -24,4 +24,5 @@
 |---|---|---|
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
 |  roomId |   String|  Required. AKA Room number. |
+| roomName | String | |
 |   floorNumber| Integer  |   |

@@ -3,8 +3,8 @@
 |---|---|---|
 |**Data Model**: ***QRCode***|  | |
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
-|  id (PrimaryKey) |   String|  Required. Reference to location of QR sign on campus. |
-|   name (SortKey)| String  |  Name of location. |
+|  qrId (PrimaryKey) |   String|  Required. Reference to location of QR sign on campus. |
+|   qrName (SortKey)| String  |  Name of location. |
 |   lat| Float  |  Latitude measured in degrees. Latitude of QR sign. |
 |   lng| Float  |  Longitude measured in degrees. Longitude of QR sign. |
 
@@ -13,8 +13,8 @@
 |---|---|---|
 |**Data Model**: ***Building***|  | |
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
-|  id (PrimaryKey)|   String|  Required. Building Code|
-|   name (SortKey)| String  |  Required. Building name |
+|  buildingId (PrimaryKey)|   String|  Required. Building Code|
+|   buildingName (SortKey)| String  |  Required. Building name |
 |   lat| Float  |  Latitude measured in degrees. |
 |   lng| Float  |  Longitude measured in degrees. |
 |   rooms| Array  |  List of _**Room**_ objects. |
@@ -23,6 +23,6 @@
 |**Data Model**: ***Room***|  | |
 |---|---|---|
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
-|  id |   String|  Required. Room number. |
+|  roomId |   String|  Required. AKA Room number. |
 |   lat| Float  |  Latitude measured in degrees. |
 |   lng| Float  |  Longitude measured in degrees. |

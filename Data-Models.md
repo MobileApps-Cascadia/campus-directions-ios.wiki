@@ -17,7 +17,7 @@
 |   buildingName | String  |  Required. Building name sometimes equals buildingId. |
 |   lat| Float  |  Latitude measured in degrees. |
 |   lng| Float  |  Longitude measured in degrees. |
-|   rooms| Array  |  List of _**Rooms**_. |
+|   rooms| Array  |  List of _**Room**(s)_. |
 #
 **Additional Data Model**
 |**Data Model**: ***Room***|  | |

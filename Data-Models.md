@@ -13,8 +13,8 @@
 |---|---|---|
 |**Data Model**: ***Building***|  | |
 | **Parameters**  | **Data Type**  | **Constraints/Notes**  |
-|  buildingId (PrimaryKey)|   String|  Required. Building Code|
-|   buildingName | String  |  Required. Building name |
+|  buildingId (PrimaryKey)|   String|  Required. Building Code.  |
+|   buildingName | String  |  Required. Building name sometimes equals buildingId. |
 |   lat| Float  |  Latitude measured in degrees. |
 |   lng| Float  |  Longitude measured in degrees. |
 |   rooms| Array  |  List of _**Room**_ objects. |

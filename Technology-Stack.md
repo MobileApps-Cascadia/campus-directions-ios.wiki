@@ -5,5 +5,6 @@
 
 ## Frontend
 **React Native** 
-
-**React Native MapBox**
+* Mapbox Maps SDK for React Native - https://github.com/react-native-mapbox-gl/maps
+* React Native QR Code Scanner - https://github.com/moaazsidat/react-native-qrcode-scanner
+* React Native Navigation - https://reactnavigation.org/docs/getting-started

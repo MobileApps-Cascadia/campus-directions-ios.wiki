@@ -1,4 +1,3 @@
-![Campus Directions Logo](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/develop/assets/campus-directions-logo.png)
 ## Campus Directions
 Campus Directions is a mobile app that is designed to help users navigate a college campus, by utilizing QR markers that provide users with step-by-step direction to campus buildings.  
   

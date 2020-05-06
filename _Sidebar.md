@@ -1,4 +1,4 @@
-### [Home](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/)
+### [Campus Directions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/)
 ### App Design
 * [Target Audiences](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Target-Audience)
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)

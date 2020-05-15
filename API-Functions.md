@@ -1,12 +1,12 @@
 Campus Directions run on the HTTP RESTful API for reading data from the DynamoDB tables, _QR_CODES_ and _BUILDINGS_. More specifically, Campus Directions uses AWS API Gateway and AWS Lambda to call the API functions.
 
-### qr_codes Table 
+### QR_CODES Table 
  
 GET /qrs --> RETURNS ALL QRCODES  
   
 GET /qr/{id} --> RETURNS SINGLE QRCODE  
 
-### buildings Table  
+### BUILDINGS Table  
 
 GET /building --> RETURNS ALL BUILDINGS  
 

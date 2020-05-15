@@ -6,3 +6,5 @@ Reasons for choosing DynamoDB were because it offers a serverless platform with 
 ### Campus Directions has **two** data tables in it's database:
 1. **QR_CODES**: This table stores the latitude and longitude coordinates for each QR marker on the campus.
 2. **BUILDINGS**: Stores a latitude and longitude coordinate and an Array of _**Room**_ objects.
+
+***

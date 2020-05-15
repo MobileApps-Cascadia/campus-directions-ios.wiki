@@ -1,1 +1,1 @@
-Campus Directions iOS Application is a collaborative effort by Cascadia College and students in the Mobile App Development [(BAS degree) program at Cascadia College](http://www.cascadia.edu/programs/degrees/mobas.aspx).
+Campus Directions iOS Application is a collaborative project by Cascadia College and students in the Mobile App Development [(BAS degree) program at Cascadia College](http://www.cascadia.edu/programs/degrees/mobas.aspx).

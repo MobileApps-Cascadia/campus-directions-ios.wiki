@@ -8,7 +8,7 @@
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
 * [Tables and Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)
-* [Data Model Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
+* [Examples](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Model-Examples)
 ### API Design
 * [API Functions](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/API-Functions)
 ### Diagrams

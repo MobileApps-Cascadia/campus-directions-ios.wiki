@@ -24,4 +24,6 @@ Users were asked to test app features through the [interactive UI Design](https:
 5. What aspect(s), if any, do you think could be improved upon?
 6. Was there anything you found unclear? If so, what was it?
 7. Is there anything that you did not see, but would like to see int he future? If so, what is it?
-8. Is there anything else you would like to share with the development team?
+8. Is there anything else you would like to share with the development team?  
+
+***

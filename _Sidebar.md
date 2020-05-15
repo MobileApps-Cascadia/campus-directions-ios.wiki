@@ -3,7 +3,7 @@
 ### App Design
 * [Target Audiences](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Target-Audience)
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)
-* [UI Design](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
+* [UI Design Mockups](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)

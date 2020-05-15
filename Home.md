@@ -1,4 +1,4 @@
-# About
+# Campus Directions
 
 Campus Directions is a mobile app, designed to help users navigate a college campus, by utilizing QR markers that provide users with step-by-step direction to campus buildings.  
   

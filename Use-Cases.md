@@ -20,3 +20,5 @@
 
 **Postcondition**: None.   
 **Exceptions**: The location of the user could not be defined, due too low cellular or WiFi reception.    
+
+***

@@ -2,7 +2,7 @@ Campus Directions run on the HTTP RESTful API for reading data from the DynamoDB
 
 ### QR_CODES Table 
  
-GET /qrs --> RETURNS ALL QRCODES  
+GET /qr --> RETURNS ALL QRCODES  
   
 GET /qr/{id} --> RETURNS SINGLE QRCODE  
 

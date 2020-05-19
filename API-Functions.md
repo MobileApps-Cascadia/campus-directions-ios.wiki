@@ -16,7 +16,7 @@ GET /building/{id}  --> RETURNS SINGLE BUILDING
   
 <br>
   
-(_Note: If you would like access to this API please [contact](https://github.com/MobileApps-Cascadia/campus-directions-ios/graphs/contributors) one of the app developers_.
+(_Note: If you would like access to this API please [contact](https://github.com/MobileApps-Cascadia/campus-directions-ios/graphs/contributors) one of the app developers_).
 
 ***
 

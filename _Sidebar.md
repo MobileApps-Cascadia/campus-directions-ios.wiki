@@ -5,6 +5,7 @@
 * [Use Cases](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Use-Cases)
 * [UI Design Mockups](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/UI-Pages)
 * [Technology Stack](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Technology-Stack)
+* [Install Instructions]()
 ### Data Design
 * [Database](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Database)
 * [Tables and Data Models](https://github.com/MobileApps-Cascadia/campus-directions-ios/wiki/Data-Models)

@@ -1,5 +1,5 @@
 ### Given information
-Campus Directions is a mobile app that is designed to help users navigate a college campus, by utilizing QR markers that provide users with step-by-step direction to campus buildings.
+CampusDirections is a mobile app that is designed to help users navigate a college campus, by utilizing QR markers that provide users with step-by-step direction to campus buildings.
 
 Users were first asked to perform the following tasks through the [interactive UI Design](https://www.figma.com/proto/GyuERvYmoWtVmRCLpTWSU2/CampusDirections-iOS?node-id=2%3A9&scaling=scale-down), on Figma. Afterwards, each user was asked to briefly answer our set of questions.
 

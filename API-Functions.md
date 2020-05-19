@@ -10,13 +10,13 @@ GET /qr/{id} --> RETURNS SINGLE QRCODE
 
 GET /building --> RETURNS ALL BUILDINGS  
 
-GET /building/{id}  --> RETURNS SINGLE BUILDING  
+GET /building/{id}  --> RETURNS SINGLE BUILDING    
   
   
   
+<br>
   
-  
-_(Note: If you would like access to this API please contact one of the [app developers](https://github.com/MobileApps-Cascadia/campus-directions-ios/graphs/contributors))_.
+(_Note: If you would like access to this API please [contact](https://github.com/MobileApps-Cascadia/campus-directions-ios/graphs/contributors) one of the app developers_.
 
 ***
 

@@ -1,7 +1,7 @@
 <h3> QRCode  Example</h3>
 <pre><code>
 {
-  qrId: “QR011”,
+  qrId: “QR05”,
   qrName: “South Parking Lot”,
   lat: 122.91,
   lng: 44.73

@@ -11,8 +11,8 @@ Or
 ## Create a IAM user   
 [Follow these instructions](https://serverless-stack.com/chapters/create-an-iam-user.html)    
 (**Note**: If you signed up for the AWS educate account your IAM Access Key ID and Secret Access Key can be found by clicking on **Account Details**, then click **Show**. As shown below)    
-![AWS Educate](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/geolocation-services/assets/aws-educate.png)   
-  ![AWS CLI](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/geolocation-services/assets/aws-cli.png)
+![AWS Educate](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/develop/assets/aws-educate.png)   
+  ![AWS CLI](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/develop/assets/aws-cli.png)
 ## Install the AWS Command Line (CLI)    
    using Pip you can install the AWS CLI (on Linux, macOS, or Unix) by running:  
    `$ sudo pip install awscli`     

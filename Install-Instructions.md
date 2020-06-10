@@ -10,7 +10,7 @@ Or
 * Signup for a free AWS Account: [https://aws.amazon.com/](https://aws.amazon.com/)    
 ## Create a IAM user   
 [Follow these instructions](https://serverless-stack.com/chapters/create-an-iam-user.html)    
-(**Note**: If you signed up the AWS educate account your IAM Access Key ID and Secret Access Key can be found by clicking on **Account Details**, then click **Show**)    
+(**Note**: If you signed up for the AWS educate account your IAM Access Key ID and Secret Access Key can be found by clicking on **Account Details**, then click **Show**. As shown below)    
 ![AWS Educate](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/geolocation-services/assets/aws-educate.png)   
   ![AWS CLI](https://github.com/MobileApps-Cascadia/campus-directions-ios/blob/geolocation-services/assets/aws-cli.png)
 ## Install the AWS Command Line (CLI)    

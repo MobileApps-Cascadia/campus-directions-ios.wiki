@@ -2,6 +2,7 @@
 **AWS**: [DynamoDB](https://aws.amazon.com/dynamodb/), [API Gateway](https://aws.amazon.com/api-gateway/), and [Lambda Functions](https://aws.amazon.com/lambda/)  
 
 **MapBox GL**: [MapBox Directions API](https://docs.mapbox.com/api/navigation/)  
+ * **Directions API**: [Documentation](https://docs.mapbox.com/api/navigation)  
 
 ## Frontend
 **[React Native](https://reactnative.dev)** 
